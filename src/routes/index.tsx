@@ -104,7 +104,10 @@ function Index() {
           <Button asChild variant="ghost" className="contact-row h-auto justify-start rounded-none px-0 whitespace-normal">
             <a href={`mailto:${portfolio.email}`} target="_blank" rel="noopener noreferrer"><Mail /><div className="min-w-0 text-left"><h3>Email</h3><p className="break-all">{portfolio.email}</p></div><ArrowUpRight className="contact-arrow" size={17} /></a>
           </Button>
-          {[{ name: "LinkedIn", Icon: Linkedin }, { name: "GitHub", Icon: Github }].map(({ name, Icon }) => <div className="contact-row" key={name}><Icon /><div><h3>{name}</h3><p>Not provided yet</p></div><ArrowUpRight className="contact-arrow" size={17} /></div>)}
+          <Button asChild variant="ghost" className="contact-row h-auto justify-start rounded-none px-0 whitespace-normal">
+            <a href={portfolio.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile of Shashank Singh"><Linkedin /><div className="min-w-0 text-left"><h3>LinkedIn</h3><p className="break-all">linkedin.com/in/shashank-singh-2a6004433</p></div><ArrowUpRight className="contact-arrow" size={17} /></a>
+          </Button>
+          <div className="contact-row"><Github /><div><h3>GitHub</h3><p>Not provided yet</p></div><ArrowUpRight className="contact-arrow" size={17} /></div>
         </div>
       </div></section>
     </main>
