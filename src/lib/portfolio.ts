@@ -7,6 +7,7 @@ export const portfolio = {
   year: "First year",
   email: "shashank.26bban0805@jecrcu.edu.in",
   linkedin: "https://www.linkedin.com/in/shashank-singh-2a6004433",
+  github: "https://github.com/shashanksingh240309-prog",
   skills: [] as string[],
   projects: [] as { name: string; category: string; description: string; tags: string[] }[],
 };

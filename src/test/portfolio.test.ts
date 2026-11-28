@@ -2,6 +2,9 @@ import { describe, expect, it } from "vitest";
 import { portfolio } from "@/lib/portfolio";
 
 describe("Provided portfolio facts", () => {
+  it("uses the supplied GitHub username for the public profile", () => {
+    expect(portfolio.github).toBe("https://github.com/shashanksingh240309-prog");
+  });
   it("uses the supplied LinkedIn profile without share tracking", () => {
     expect(portfolio.linkedin).toBe("https://www.linkedin.com/in/shashank-singh-2a6004433");
   });

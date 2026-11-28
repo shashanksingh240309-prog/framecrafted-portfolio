@@ -107,7 +107,9 @@ function Index() {
           <Button asChild variant="ghost" className="contact-row h-auto justify-start rounded-none px-0 whitespace-normal">
             <a href={portfolio.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile of Shashank Singh"><Linkedin /><div className="min-w-0 text-left"><h3>LinkedIn</h3><p className="break-all">linkedin.com/in/shashank-singh-2a6004433</p></div><ArrowUpRight className="contact-arrow" size={17} /></a>
           </Button>
-          <div className="contact-row"><Github /><div><h3>GitHub</h3><p>Not provided yet</p></div><ArrowUpRight className="contact-arrow" size={17} /></div>
+          <Button asChild variant="ghost" className="contact-row h-auto justify-start rounded-none px-0 whitespace-normal">
+            <a href={portfolio.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub profile of Shashank Singh"><Github /><div className="min-w-0 text-left"><h3>GitHub</h3><p className="break-all">github.com/shashanksingh240309-prog</p></div><ArrowUpRight className="contact-arrow" size={17} /></a>
+          </Button>
         </div>
       </div></section>
     </main>
