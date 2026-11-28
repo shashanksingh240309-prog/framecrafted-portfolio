@@ -1,4 +1,5 @@
 # Portfolio
+- [ ] Add the user's existing Botpress chatbot — waiting for its webchat embed code.
 - [x] Build the requested single scrolling portfolio with mobile navigation.
 - [x] Include only provided identity and education; omit invented content.
 - [x] Add the confirmed contact email to the Contact section and footer.
