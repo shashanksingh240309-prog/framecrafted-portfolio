@@ -5,6 +5,7 @@ export const portfolio = {
   university: "JECRC University",
   city: "Jaipur, India",
   year: "First year",
+  email: "shashank.26bban0805@jecrcu.edu.in",
   skills: [] as string[],
   projects: [] as { name: string; category: string; description: string; tags: string[] }[],
 };

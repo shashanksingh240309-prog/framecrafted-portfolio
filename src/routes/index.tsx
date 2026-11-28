@@ -101,10 +101,13 @@ function Index() {
       <section id="contact" className="portfolio-section"><div className="page-container section-grid">
         <div><SectionLabel number="05">Contact</SectionLabel><h2 className="section-heading">Let’s connect.</h2><p className="body-copy">Jaipur, India</p></div>
         <div className="contact-list">
-          {[{ name: "Email", Icon: Mail }, { name: "LinkedIn", Icon: Linkedin }, { name: "GitHub", Icon: Github }].map(({ name, Icon }) => <div className="contact-row" key={name}><Icon /><div><h3>{name}</h3><p>Not provided yet</p></div><ArrowUpRight className="contact-arrow" size={17} /></div>)}
+          <Button asChild variant="ghost" className="contact-row h-auto justify-start rounded-none px-0 whitespace-normal">
+            <a href={`mailto:${portfolio.email}`} target="_blank" rel="noopener noreferrer"><Mail /><div className="min-w-0 text-left"><h3>Email</h3><p className="break-all">{portfolio.email}</p></div><ArrowUpRight className="contact-arrow" size={17} /></a>
+          </Button>
+          {[{ name: "LinkedIn", Icon: Linkedin }, { name: "GitHub", Icon: Github }].map(({ name, Icon }) => <div className="contact-row" key={name}><Icon /><div><h3>{name}</h3><p>Not provided yet</p></div><ArrowUpRight className="contact-arrow" size={17} /></div>)}
         </div>
       </div></section>
     </main>
-    <footer><div className="page-container footer-inner"><span className="footer-name">Shashank Singh<span className="text-primary">.</span></span><p>Business student · Jaipur, India</p><Mail aria-label="Email not provided yet" /></div></footer>
+    <footer><div className="page-container footer-inner"><span className="footer-name">Shashank Singh<span className="text-primary">.</span></span><p>Business student · Jaipur, India</p><Button asChild variant="ghost" size="icon"><a href={`mailto:${portfolio.email}`} target="_blank" rel="noopener noreferrer" aria-label="Email Shashank Singh" title="Email Shashank Singh"><Mail /></a></Button></div></footer>
   </>;
 }

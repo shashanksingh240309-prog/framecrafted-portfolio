@@ -2,6 +2,9 @@ import { describe, expect, it } from "vitest";
 import { portfolio } from "@/lib/portfolio";
 
 describe("Provided portfolio facts", () => {
+  it("uses the confirmed contact email", () => {
+    expect(portfolio.email).toBe("shashank.26bban0805@jecrcu.edu.in");
+  });
   it("uses Shashank's provided education", () => {
     expect(portfolio.name).toBe("Shashank Singh");
     expect(portfolio.university).toBe("JECRC University");
