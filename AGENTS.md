@@ -33,3 +33,4 @@ use the editor.
 - Keep portfolio facts in `src/lib/portfolio.ts`; empty collections remain empty until real details are supplied, so presentation cannot silently introduce achievements.
 - Keep this explicitly requested scrolling portfolio on the index route with anchor navigation and scroll-based active links, so all six sections remain one continuous page.
 - Keep visual roles and responsive styles in `src/styles.css` and use the shared Button variants for actions, so the design remains consistent and beginner-friendly.
+- Load the supplied Botpress webchat through ordered deferred index-route scripts; Botpress owns the chat interface, conversation settings, and inference, so no duplicate chat service is needed.

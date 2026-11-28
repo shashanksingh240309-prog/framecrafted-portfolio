@@ -6,6 +6,10 @@ import architecture from "@/assets/architecture.jpg";
 import { portfolio } from "@/lib/portfolio";
 
 export const Route = createFileRoute("/")({
+  scripts: () => [
+    { src: "https://cdn.botpress.cloud/webchat/v5.0/inject.js", defer: true },
+    { src: "https://files.bpcontent.cloud/2026/11/28/19/20261128192105-OQGZ2LR3.js", defer: true },
+  ],
   head: () => ({ meta: [
     { title: "Shashank Singh | BBA Student & Personal Portfolio" },
     { name: "description", content: "Meet Shashank Singh, a first-year BBA student at JECRC University in Jaipur. Explore his education and personal portfolio." },
